@@ -20,6 +20,10 @@
 
   const RDF = 'http://www.w3.org/1999/02/22-rdf-syntax-ns#';
   const RDFS = 'http://www.w3.org/2000/01/rdf-schema#';
+  // De MIM-namespace. In de shapes/ontologie wordt http + '#' gebruikt; in het
+  // wild komt ook https + '/' voor. MIM verwijst naar de canonieke (http#) vorm,
+  // maar herkent beide via MIM_NS_RE.
+  const MIM = 'http://modellen.mim-standaard.nl/def/mim#';
   // MIM komt in het wild in twee vormen voor: met http en '#', en met https en
   // '/'. Beide zijn dezelfde namespace, dus herkennen we ze allebei.
   const MIM_NS_RE = /^https?:\/\/modellen\.mim-standaard\.nl\/def\/mim[#/]/;
